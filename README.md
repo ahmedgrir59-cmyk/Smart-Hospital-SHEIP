@@ -52,6 +52,20 @@ The operations dashboard shows ambulance availability and hospital capacity acro
 
 - **React and TypeScript** power five views. **Zustand** keeps the selected scenario and patient context available across the interface.
 - **Recharts** displays sample forecasts. **i18next** supplies Arabic and English labels.
-- The frontend supports chat and dispatch requests through a separate API. A production workflow would need distinct confirmations for request receipt, crew assignment and hospital notification.
 
-This repository contains the public walkthrough, screenshots and video. The application source is kept separate.
+## Run the frontend locally
+
+Use Node.js 22.12+ or 24 and npm.
+
+```sh
+git clone https://github.com/ahmedgrir59-cmyk/Smart-Hospital-SHEIP.git
+cd Smart-Hospital-SHEIP
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite. Go to **/system** and try **DEMO-001** or switch scenarios. Use fictional inputs only. The screenshots show an earlier demo with different sample labels.
+
+The public build uses local sample responses for chat and dispatch. No backend, credentials or patient records are required. Dispatch status changes are simulated. The separate backend and messaging integrations are excluded.
+
+Run `npx tsc --noEmit` for type checks and `npm run build` for a production build.
