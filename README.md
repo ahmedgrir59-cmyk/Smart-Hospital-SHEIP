@@ -69,3 +69,9 @@ Open the local URL printed by Vite. Go to **/system** and try **DEMO-001** or sw
 The public build uses local sample responses for chat and dispatch. No backend, credentials or patient records are required. Dispatch status changes are simulated. The separate backend and messaging integrations are excluded.
 
 Run `npx tsc --noEmit` for type checks and `npm run build` for a production build.
+
+
+<!-- SHEIP-BACKEND-SOURCE -->
+## Local research backend
+
+The original FastAPI research engine is available in [backend/](backend/README.md). The public React demo remains offline; live integration requires response adapters and a permitted local dataset. No real dispatch or clinical operation is enabled.
